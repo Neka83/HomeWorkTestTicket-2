@@ -26,7 +26,7 @@ public class Ticket2Demo {
         list.removeFirst();
         list.removeLast();
 
-        // ===== Exception in constructor =====
+        // ===== Exception in constructor ======
         try {
             User user = new User(-10);
         } catch (IllegalArgumentException e) {
